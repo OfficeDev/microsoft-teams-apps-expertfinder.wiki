@@ -4,28 +4,28 @@
 Expert Finder Bot application has the following components :
 
  - **Expert Finder Bot**: 
-This is a web application built using the [Bot Framework SDK v4 for .NET] (https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1] (https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1). The bot has a conversational interface with personal scope. It also implements a messaging extension with query commands, which the users can use to see the list of user based on skills, interests and schools. The application is powered by Microsoft Graph and SharePoint REST APIs for managing and searching user profiles respectively.
+This is a web application built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1). The bot has a conversational interface with personal scope. It also implements a messaging extension with query commands, which the users can use to see the list of user based on skills, interests and schools. The application is powered by Microsoft Graph and SharePoint REST APIs for managing and searching user profiles respectively.
 
 **Bot Commands**
 
- - **My Profile**: Responds with the user profile card with the profile information as provided in their AAD. User is presented with his/her profile card. The user profile details are fetched through [Update user](https://docs.microsoft.com/en-us/graph/api/user-update?view=graph-rest-1.0&tabs=http)  API from AAD. The card has two action buttons stated below :
+ - **My Profile**: Responds with the user profile card with the profile information as provided in their Azure Active Directory. User is presented with his/her profile card. The user profile details are fetched through [Update user](https://docs.microsoft.com/en-us/graph/api/user-update?view=graph-rest-1.0&tabs=http)  API from Azure Active Directory. The card has two action buttons stated below :
 	
 	- **View more**: User clicks on "View more" button which toggles a show card with form fields for user attributes as skills,interests and schools. The form fields will not be editable.
-		The show card will have a button titled ‘Go to profile’. On click, the user will be redirected to a browser view of his/her AAD profile. This lets the user update any other information included in the outlook profile page and which is outside the scope of the bot.
+		The show card will have a button titled ‘Go to profile’. On click, the user will be redirected to a browser view of his/her Azure Active Directory profile. This lets the user update any other information included in the outlook profile page and which is outside the scope of the bot.
 Click [here] (https://docs.microsoft.com/en-us/graph/api/user-get?view=graph-rest-beta&tabs=http) to know more about get user profile from microsoft graph api.
 	- **Edit profile**:
 		User clicks on the button to Edit his/her Profile.
-		A task module opens which will contain the form fields in an adaptive card layout. The adaptive card will be titled as My profile followed by a suggestive text to the user indicating what to expect/fill out in the form fields. Each form field will have a title and a multiline text box for the user to add appropriate details. Existing information in the user’s profile will be prefilled.
+		A task module opens which will contain the form fields in an adaptive card layout. The adaptive card will be titled as My profile followed by a suggestive text to the user indicating what to expect/fill out in the form fields. Each form field will have a title and a multi line text box for the user to add appropriate details. Existing information in the user’s profile will be pre-filled.
 Click [here] (https://docs.microsoft.com/en-us/sharepoint/dev/general-development/sharepoint-search-rest-api-overview#sourceid) to know more about update user profile from microsoft graph api.	
 		-	Full Name: A non-editable field that reflects the user’s name as reflected in the User profile.
 
-		-	About Me:  A freeform text entry field for the user to describe themselves. Maximum Length: 300 characters.
+		-	About Me:  A free form text entry field for the user to describe themselves. Maximum Length: 300 characters.
 	
-		-	Interests:  A freeform text entry field for the user to describe their interests. Multiple values to be separated by semi-colons.  Maximum Length: 100 characters.
+		-	Interests:  A free form text entry field for the user to describe their interests. Multiple values to be separated by semi-colons.  Maximum Length: 100 characters.
 	
-		-	Schools:  A freeform text entry field for the user to describe the schools they have attended.  Multiple values to be separated by semi-colons.  Maximum Length: 200 characters
+		-	Schools:  A free form text entry field for the user to describe the schools they have attended.  Multiple values to be separated by semi-colons.  Maximum Length: 200 characters
 	
-		-	Skills:  A freeform text entry field for the user to enumerate their skills.  Multiple values to be separated by semi-colons.  Maximum Length: 100 characters.
+		-	Skills:  A free form text entry field for the user to enumerate their skills.  Multiple values to be separated by semi-colons.  Maximum Length: 100 characters.
 
 
 End-user interacting with Expert finder Bot with "My profile" command:
@@ -80,7 +80,7 @@ The user can select one or multiple individuals from the search results up to a 
 
 Application leverages below listed Microsoft Graph and SharePoint APIs using user delegated permission.
 
-| **Sr No** |**Use Case**|**API**|**Delegated Permission**|
+| **Sr No** |**Use Case**|**API Endpoint**|**Delegated Permission**|
 |-----|---------------|------------------------------------|-------------|
 |1|Get user profile details from graph APIs|https://graph.microsoft.com/v1.0/users|User.Read|
-|2|Get user profile details from SharePoint APIs |https://<SharepointSteName>.sharepoint.com/_api/search/query?querytext='<SearchQuery>'&sourceid=B09A7990-05EA-4AF9-81EF-EDFAB16C4E31|AllSites.Read|  
+|2|Get user profile details from SharePoint APIs |https://{SharePointSiteName}.sharepoint.com/_api/search/query?querytext='<SearchQuery>'&sourceid=B09A7990-05EA-4AF9-81EF-EDFAB16C4E31|AllSites.Read|  
