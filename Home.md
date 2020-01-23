@@ -6,7 +6,7 @@ Expert Finder app has following teams capabilities :
 - Personal scope bot
 - Messaging extension
 
-**Expert Finder bot**
+**Personal bot**
  - **My Profile**: Using this command users will be able to view their AAD profile information in a card. The card will have call to action buttons that will let them add or modify information in their AAD profile or view details about other attributes.
 
 ![MyProfileCard](images/MyProfileCard.png)
@@ -19,7 +19,7 @@ Expert Finder app has following teams capabilities :
 
 ![SearchTaskModule](images/SearchTaskModule.png)
 
- **Expert Finder messaging extention**
+ **Messaging Extension**
  
  Users can search for individuals within the organization whose attributes match the user search keyword using the messaging extension.
 
