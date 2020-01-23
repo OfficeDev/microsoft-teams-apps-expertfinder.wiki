@@ -1,5 +1,3 @@
-# Cost Estimates
-
 ## Assumptions
 
 The estimate below assumes:
@@ -28,6 +26,7 @@ The recommended SKU for a production environment is:
 Prices were taken from the  [Pricing](https://azure.microsoft.com/en-us/pricing/)  on 14 December 2019, for the West US 2 region.
 
 Use the  [Azure Pricing Calculator](https://azure.com/e/c78364acc9284d6ba36e9b1a33de7a6f)  to model different service tiers and usage patterns.
+
 | Resource | Tier |Load|Monthly price|
 |--|--|--|--
 | Bot Channels Registration | F0 |N/A|Free

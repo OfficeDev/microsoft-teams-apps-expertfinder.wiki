@@ -1,4 +1,3 @@
-# Solution Overview
 
 ![Flow_diagram](/wiki/images/Flow_diagram.png)
 

@@ -14,11 +14,12 @@ All these resources are created in your Azure subscription. None are hosted dire
 
 **UserProfileActivityInfo Table**
 
-The table has following rows :
+This table stores the following attributes:
+
 |Attribute|Comment  |
 |--|--|
-| PartitionKey | "UserProfileActivityInfo", which is a constant value.
-|RowKey | New guid to uniquely identify user card activity.
-|TimeStamp| Date time of row creation/updation.
-|MyProfileCardActivityId| Activity id of My profile card.
-|MyProfileCardId| Unique id created in app for each my profile card.
+| PartitionKey | "UserProfileActivityInfo", which is a constant value
+|RowKey | New guid to uniquely identify user card activity
+|TimeStamp| Date time of row creation/updation
+|MyProfileCardActivityId| Activity id of My profile card
+|MyProfileCardId| Unique id created in app for each my profile card
