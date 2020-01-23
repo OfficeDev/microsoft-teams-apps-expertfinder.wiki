@@ -1,9 +1,9 @@
 
-![Flow_diagram](/wiki/images/Flow_diagram.png)
+![Flow_diagram](images/Flow_diagram.png)
 
-Expert Finder Bot application has the following components :
+Expert Finder Bot application has the following component:
 
- - **Expert Finder Bot**: 
+**Expert Finder Bot**: 
 This is a web application built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1). The bot has a conversational interface with personal scope. It also implements a messaging extension with query commands, which the users can use to see the list of user based on skills, interests and schools. The application is powered by Microsoft Graph and SharePoint REST APIs for managing and searching user profiles respectively.
 
 **Bot Commands**
