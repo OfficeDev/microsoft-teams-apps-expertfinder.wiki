@@ -85,5 +85,5 @@ Application leverages below listed Microsoft Graph and SharePoint APIs using use
 
 | **Sr No** |**Use Case**|**API Endpoint**|**Delegated Permission**|
 |-----|---------------|------------------------------------|-------------|
-|1|Get user profile details from graph APIs|https://graph.microsoft.com/v1.0/users|User.Read|
+|1|Get and update user profile details from graph APIs|https://graph.microsoft.com/v1.0/users|User.Read|
 |2|Get user profile details from SharePoint APIs |https://{SharePointSiteName}.sharepoint.com/_api/search/query?querytext='<SearchQuery>'&sourceid=B09A7990-05EA-4AF9-81EF-EDFAB16C4E31|AllSites.Read|  
