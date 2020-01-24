@@ -1,8 +1,8 @@
 
 ## Expert Finder
-Expert Finder allows employees to search for experts in an organization based on their skills, interests and schools.It also provides users the ability to update details into their Azure Active Directory profile and keep it up to date.
+Expert Finder allows employees to search for experts in an organization based on their skills, interests and schools. It also provides users the ability to update details into their Azure Active Directory profile and keep it up to date.
 
-Expert Finder app has following teams capabilities :
+Expert Finder app has following teams capabilities:
 - Personal scope bot
 - Messaging extension
 
@@ -13,7 +13,7 @@ Expert Finder app has following teams capabilities :
 
 [[/Images/EditProfile.png|Edit profile card)]]
 
- - **Search**: This command allows the users to search for experts within the organization whose attributes match with the search keyword. They will be able to select a max of 5 user profiles and view details pertaining to them.
+ - **Search**: This command allows the users to search for experts within the organization whose attributes match with the search keyword. They will be able to select up to 5 user profiles and view details pertaining to them.
  
 [[/Images/SearchFeature.png|Search feature)]]
 
