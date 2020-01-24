@@ -1,9 +1,8 @@
 
-![Flow_diagram](images/Flow_diagram.png)
+[[/Images/Flow_diagram.png|Flow_diagram]]
 
-Expert Finder Bot application has the following component:
 
-**Expert Finder Bot**: 
+**Expert Finder bot**: 
 This is a web application built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1). The bot has a conversational interface with personal scope. It also implements a messaging extension with query commands, which the users can use to see the list of user based on skills, interests and schools. The application is powered by Microsoft Graph and SharePoint REST APIs for managing and searching user profiles respectively.
 
 **Bot Commands**
@@ -30,9 +29,9 @@ Click [here] (https://docs.microsoft.com/en-us/sharepoint/dev/general-developmen
 
 End-user interacting with Expert finder Bot with "My profile" command:
 
-![My profile](/wiki/images/MyprofileShowCard.png)
+[[/Images/MyprofileShowCard.png|My profile]]
 
-![Edit profile](/wiki/images/EditProfile.png)
+[[/Images/EditProfile.png|Edit profile]]
 
  - **Search**: Responds with the card with suggestive text and a button which invokes the task module to add the details to search for experts.
  The user types in the command **“Search”** to search for experts across the organizations based on their interests/skills or schools they attended.
@@ -50,11 +49,12 @@ The bot uses SharePoint search Rest API to search for users profiles that matche
 
 SharePoint [local people search](https://social.technet.microsoft.com/wiki/contents/articles/25074.sharepoint-online-working-with-people-search-and-user-profiles.aspx) source id is constant across all SharePoint subscriptions i.e "B09A7990-05EA-4AF9-81EF-EDFAB16C4E31".
 
-End-user interacting with Expert Finder Bot with Search command:
+End-user interacting with Expert Finder bot with Search command:
 
-![SearchCard](/wiki/images/SearchCard.png)
+[[/Images/SearchCard.png|SearchCard]]
 
-![SearchTaskModule](/wiki/images/SearchTaskModule.png)
+[[/Images/SearchTaskModule.PNG|Search for individuals]]
+
 
 The user can select one or multiple individuals from the search results up to a maximum of 5 and click on ‘View’. The task module will be closed, and the bot responds with the profile cards for each of the selected individuals. Each profile card will have the following details:
 - Name of the User 
@@ -64,17 +64,17 @@ The user can select one or multiple individuals from the search results up to a 
   - **Start a chat**: The user can initiate a personal chat with the individual.
   - **View more**: On user click, a show card would be visible that displays the user’s secondary profile info.
 
-![SelectedUserCard](/wiki/images/SelectedUserCard.png)
+[[/Images/SelectedUserCard.png|Selected Profile Card]]
 
-**Messaging Extension**: The bot is also accompanied with a messaging extension. The ME will have tabs for:
+**Messaging Extension**: The bot is also accompanied with a messaging extension. It will have tabs for:
 - **Skills**:  The tab when in focus will contain the list of individuals whose skills matched with the user entered search keyword. By default, it will have a suggestive text. 
 - **Interests**: The tab when in focus will contain the list of individuals whose interests matched with the user entered search keyword. By default, it will have a suggestive text. 
 - **Schools**:   The tab when in focus will contain the list of individuals whose schools matched with the user entered search keyword. By default, it will have a suggestive text.
 
-![MessagingExtension](/wiki/images/MessagingExtension.png)
+[[/Images/MessagingExtension.PNG|Messaging Extension]]
 
  ## Azure table storage
- Azure table storage to store application metadata and user favorite rooms.
+ Azure table storage to store application metadata and user favorited room data.
 
  ## Microsoft Graph APIs 
 
