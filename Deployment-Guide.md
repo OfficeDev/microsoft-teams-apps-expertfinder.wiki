@@ -55,7 +55,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1.  Click on the "Deploy to Azure" button below.
 
-[[/Images/AzureDeployButton.png|(https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-expertfinder%2Fmaster%2FDeployment%2Fazuredeploy.json)]]
+[![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-apps-expertfinder/wiki/Images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-expertfinder%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2.  When prompted, log in to your Azure subscription.
 3.  Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
