@@ -17,13 +17,13 @@ Expert Finder app has following teams capabilities :
  
 [[/Images/SearchFeature.png|Search feature)]]
 
-[[/Images/SearchTaskModule.png|Task module search)]]
+[[/Images/SearchTaskModule.PNG|Task module search)]]
 
  **Messaging Extension**
  
  Users can search for individuals within the organization whose attributes match the user search keyword using the messaging extension.
 
-[[/Images/MessagingExtension.png|Messaging extension)]]
+[[/Images/MessagingExtension.PNG|Messaging extension)]]
 
 **Applicable scenarios:**
 1. Best used in a large organization with multiple work locations. 
