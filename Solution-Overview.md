@@ -11,11 +11,11 @@ This is a web application built using the [Bot Framework SDK v4 for .NET](https:
 	
 	- **View more**: User clicks on "View more" button which toggles a show card with form fields for user attributes as skills,interests and schools. The form fields will not be editable.
 		The show card will have a button titled ‘Go to profile’. On click, the user will be redirected to a browser view of his/her Azure Active Directory profile. This lets the user update any other information included in the outlook profile page and which is outside the scope of the bot.
-Click [here] (https://docs.microsoft.com/en-us/graph/api/user-get?view=graph-rest-beta&tabs=http) to know more about get user profile from microsoft graph api.
+Click [here](https://docs.microsoft.com/en-us/graph/api/user-get?view=graph-rest-beta&tabs=http) to know more about get user profile from microsoft graph api.
 	- **Edit profile**:
 		User clicks on the button to Edit his/her Profile.
 		A task module opens which will contain the form fields in an adaptive card layout. The adaptive card will be titled as My profile followed by a suggestive text to the user indicating what to expect/fill out in the form fields. Each form field will have a title and a multi line text box for the user to add appropriate details. Existing information in the user’s profile will be pre-filled.
-Click [here] (https://docs.microsoft.com/en-us/sharepoint/dev/general-development/sharepoint-search-rest-api-overview#sourceid) to know more about update user profile from microsoft graph api.	
+Click [here](https://docs.microsoft.com/en-us/sharepoint/dev/general-development/sharepoint-search-rest-api-overview#sourceid) to know more about update user profile from microsoft graph api.	
 		-	Full Name: A non-editable field that reflects the user’s name as reflected in the User profile.
 
 		-	About Me:  A free form text entry field for the user to describe themselves. Maximum Length: 300 characters.
