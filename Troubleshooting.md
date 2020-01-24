@@ -37,4 +37,4 @@ Please go to app-insights and check for errors.
 ![AppInsights](/wiki/images/AppInsights.png)
 
 **Didn't find your problem here?**
-## TO DO :paste the issue url
+Please report the issue [here](https://github.com/OfficeDev/microsoft-teams-apps-expertfinder/issues/new)
