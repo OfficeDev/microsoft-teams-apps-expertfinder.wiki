@@ -23,18 +23,18 @@ Register one Azure AD applications in your tenant's directory
 	 - **Supported account types**: Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)"
 	 - For Redirect URI
 		 - Select Web
-		 - Set the URL to [https://token.botframework.com/.auth/web/redirect](https://token.botframework.com/.auth/web/redirect)	
+		 - Set the URL to [https://token.botframework.com/.auth/web/redirect](https://token.botframework.com/.auth/web/redirect)
 
-![multitenant_creation](Images/multitenant_creation.png)
+[[Images/multitenant_creation.PNG|Multi tenant creation]]
 
 3.  Click on the "Register" button.
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the  **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to  **Multiple organizations**.
 
-![Overview](https://github.com/OfficeDev/microsoft-teams-apps-expertfinder/Images/multitenant_app_overview.png)
+![App Overview](/Images/multitenant_app_overview.PNG)
 
 5. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description (Name of the secret) for the secret and select an expiry time (As per the requirement). Click "Add".
 
-![Secret overview](images/multitenant_app_secret.png)
+![Secret overview](/Images/multitenant_app_secret.PNG)
 
 6. Once the client secret is created, copy its **Value**; we will need it later.
 At this point you have 3 values:
@@ -55,7 +55,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1.  Click on the "Deploy to Azure" button below.
 
-[![Deploy to Azure](images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-expertfinder%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[![Deploy to Azure](/Images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-expertfinder%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2.  When prompted, log in to your Azure subscription.
 3.  Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -143,7 +143,7 @@ Create Teams app package: to install in personal chat.
 5.  In the "validDomains" section, replace the <> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "ExpertFinder" as the base name, change the placeholder to ExpertFinder.azurewebsites.net.
 	Also add "token.botframework.com" in the valid domains for allowing the Azure AD sign-in prompt to open.
 
-![manifest](images/manifest.png)
+![manifest](/Images/manifest.png)
 
 6.  Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 
