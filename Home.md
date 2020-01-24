@@ -7,23 +7,23 @@ Expert Finder app has following teams capabilities :
 - Messaging extension
 
 **Personal bot**
- - **My Profile**: Using this command users will be able to view their AAD profile information in a card. The card will have call to action buttons that will let them add or modify information in their AAD profile or view details about other attributes.
+ - **My Profile**: Using this command users will be able to view their AAD profile information in a card. The card will have call to action buttons that will let them add or modify information in their Azure Active Directory profile or view details about other attributes.
 
 [[/Images/MyProfileCard.png|My profile card]]
 
-![EditProfile](Images/EditProfile.png)
+[[/Images/EditProfile.png|Edit profile card)]]
 
  - **Search**: This command allows the users to search for experts within the organization whose attributes match with the search keyword. They will be able to select a max of 5 user profiles and view details pertaining to them.
  
-![SearchCard](images/SearchFeature.png)
+[[/Images/SearchFeature.png|Search feature)]]
 
-![SearchTaskModule](images/SearchTaskModule.png)
+[[/Images/SearchTaskModule.png|Task module search)]]
 
  **Messaging Extension**
  
  Users can search for individuals within the organization whose attributes match the user search keyword using the messaging extension.
 
-![MessagingExtension](images/MessagingExtension.png)
+[[/Images/MessagingExtension.png|Messaging extension)]]
 
 **Applicable scenarios:**
 1. Best used in a large organization with multiple work locations. 
