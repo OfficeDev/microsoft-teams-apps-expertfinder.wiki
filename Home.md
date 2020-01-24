@@ -11,7 +11,7 @@ Expert Finder app has following teams capabilities :
 
 [[/Images/MyProfileCard.png|My profile card]]
 
-![EditProfile](/Images/EditProfile.png)
+![EditProfile](Images/EditProfile.png)
 
  - **Search**: This command allows the users to search for experts within the organization whose attributes match with the search keyword. They will be able to select a max of 5 user profiles and view details pertaining to them.
  
