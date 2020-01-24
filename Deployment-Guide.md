@@ -55,7 +55,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1.  Click on the "Deploy to Azure" button below.
 
-[[/Images/AzureDeployButton.png|Deploy to Azure]](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-expertfinder%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[[/Images/AzureDeployButton.png|(https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-expertfinder%2Fmaster%2FDeployment%2Fazuredeploy.json)]]
 
 2.  When prompted, log in to your Azure subscription.
 3.  Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -63,10 +63,10 @@ We recommend that you copy these values into a text file, using an application l
 
 -   We recommend creating a new resource group.
 
-- The resource group location MUST be in a datacenter that supports: Application Insights; Storage Account. For an up-to-date list, click  [here](https://azure.microsoft.com/en-us/global-infrastructure/services/?products=logic-apps,cognitive-services,search,monitor), and select a region where the following services are available:
+- The resource group location MUST be in a data center that supports: Application Insights; Storage Account. For an up-to-date list, click  [here](https://azure.microsoft.com/en-us/global-infrastructure/services/?products=logic-apps,cognitive-services,search,monitor), and select a region where the following services are available:
     
     -   Application Insights
-    -   Storage Accounth
+    -   Storage Account
     
 5.  Enter a "Base Resource Name", which the template uses to generate names for the other resources.
 
@@ -81,7 +81,7 @@ We recommend that you copy these values into a text file, using an application l
     
 9.  **Tenant Id**: The tenant ID of Bot.
 
-10. **Site Url** : SharePoint site uri.
+10. **Site URL** : SharePoint site URL.
 
 11. **Security Key** : SharePoint security key for creating custom JWT access token.
     
