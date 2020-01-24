@@ -9,7 +9,7 @@ Expert Finder app has following teams capabilities :
 **Personal bot**
  - **My Profile**: Using this command users will be able to view their AAD profile information in a card. The card will have call to action buttons that will let them add or modify information in their AAD profile or view details about other attributes.
 
-[[images/MyProfileCard.png|My profile card]]
+[[/images/MyProfileCard.png|My profile card]]
 
 ![EditProfile](images/EditProfile.png)
 
