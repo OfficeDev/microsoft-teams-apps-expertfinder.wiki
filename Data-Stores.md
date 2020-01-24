@@ -4,7 +4,7 @@ The app uses the following data store:
 All these resources are created in your Azure subscription. None are hosted directly by Microsoft.
 
 1.  **Azure Storage Account**
-	- [Table] to store user profile card acitivity so that same card can be updated after updating the profile.
+	- [Table] to store user profile card activity so that same card can be updated after updating the profile.
 	- [Blob] to store bot state to check whether welcome card is sent to the user. Blob storage has container name as "bot-state".
 
 2. **Azure Active Directory**
