@@ -2,9 +2,9 @@
 
 The estimate below assumes:
 
--   500 users in the tenant.
--   Each user performs 5 profile updates per month.
--   Each user uses messaging extension search up to 20 times per month	.
+-   500 users in the tenant
+-   Each user performs 5 profile updates per month
+-   Each user uses messaging extension search up to 20 times per month
 
 ## SKU recommendations
 The recommended SKU for a production environment is:
@@ -13,7 +13,7 @@ The recommended SKU for a production environment is:
  
 ## [](/wiki/costestimate#estimated-load)Estimated load
 
-**Data storage**: up to 1 GB usage of azure table storage.
+**Data storage**: up to 1 GB usage of azure table storage and up to 1 GB usage of azure blob storage.
 
 **Table data operations**:
 - Storage is used to maintain the state of user profile activity information which eventually is used to refresh profile card.
@@ -25,9 +25,9 @@ The recommended SKU for a production environment is:
 - Total number of read calls in storage = 500 users * 1 welcome message = 500 operations (occurs just once during application installation)
 
 ## Estimated cost
-**IMPORTANT:**  This is only an estimate, based on the assumptions above. Your actual costs may vary.
+**IMPORTANT:**  This is only an estimate based on the assumptions above. Your actual costs may vary.
 
-Prices were taken from the  [Pricing](https://azure.microsoft.com/en-us/pricing/)  on 23 January 2020, for the West US 2 region.
+Prices were taken from the  [Pricing](https://azure.microsoft.com/en-us/pricing/) on 23 January 2020, for the West US 2 region.
 
 Use the  [Azure Pricing Calculator](https://azure.com/e/0d63cab8e31b4efb9d90d8619c7105ca)  to model different service tiers and usage patterns.
 
