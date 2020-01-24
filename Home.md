@@ -1,6 +1,6 @@
 
 ## Expert Finder
-Expert Finder allows employees to search for experts in an organization based on their skills, interests and schools. It also provides users the ability to update details into their Azure Active Directory profile and keep it up to date.
+Expert Finder bot allows employees to search for experts in an organization based on their skills, interests and schools. It also provides users the ability to update details into their Azure Active Directory profile and keep it up to date.
 
 Expert Finder app has following teams capabilities:
 - Personal scope bot
