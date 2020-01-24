@@ -25,7 +25,7 @@ Register one Azure AD applications in your tenant's directory
 		 - Select Web
 		 - Set the URL to [https://token.botframework.com/.auth/web/redirect](https://token.botframework.com/.auth/web/redirect)	
 
-![multitenant_creation](images/multitenant_creation.png)
+![multitenant_creation](Images/multitenant_creation.png)
 
 3.  Click on the "Register" button.
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the  **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to  **Multiple organizations**.
