@@ -1,6 +1,6 @@
 
-## Expert Finder Bot
-Expert Finder Bot allows employees to search for experts in an organization based on their skills, interests and schools.It also provides users the ability to update details into their AAD profile and keep it up to date.
+## Expert Finder
+Expert Finder allows employees to search for experts in an organization based on their skills, interests and schools.It also provides users the ability to update details into their AAD profile and keep it up to date.
 
 Expert Finder app has following teams capabilities :
 - Personal scope bot
@@ -9,7 +9,7 @@ Expert Finder app has following teams capabilities :
 **Personal bot**
  - **My Profile**: Using this command users will be able to view their AAD profile information in a card. The card will have call to action buttons that will let them add or modify information in their AAD profile or view details about other attributes.
 
-![MyProfileCard](images/MyProfileCard.png)
+[[images/MyProfileCard.png|My profile card]]
 
 ![EditProfile](images/EditProfile.png)
 
@@ -30,11 +30,11 @@ Expert Finder app has following teams capabilities :
 2. New hires in the organization could use the app to initiate personal conversations with individuals who share similar skills/interests or to connect with the school alumni group.
 
 ### **Bot Commands**
-The supported BOT commands for the app are described in this section.
+The supported bot commands for the app are described in this section.
 
 | **Bot Command** |**Bot Response**
 |----------------|-------------------------------|
-|**Help**|Presents a list of commands that the BOT supports |
+|**Help**|Presents a list of commands that the bot supports |
 |**My profile**|Responds with the user profile card with the profile information as provided in Azure Active Directory|
 |**Search**|Responds with the card with suggestive text and a button which invokes the task module to add the details to search for experts|
 
