@@ -12,7 +12,7 @@ To begin, you will need:
     
 -   Application Insights
 
-A copy of the Expert Finder app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-expertfinder)
+A copy of the Expert Finder bot GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-expertfinder)
 
 ### Step 1: Register Azure AD application:
 Register one Azure AD applications in your tenant's directory
@@ -47,7 +47,7 @@ We recommend that you copy these values into a text file, using an application l
 
 -   Click Add a permission to show the Request API permissions pane.
 -   Select Microsoft APIs and Microsoft Graph : Choose Delegated permissions and make sure the permissions you need are selected. Expert finder requires User.Read permission.
--	Select SharePoint APIs : Choose Delegated permissions and make sure the permissions you need are selected. Expert finder requires AllSites.Read permission.
+-	Select SharePoint APIs : Choose Delegated permissions and make sure the permissions you need are selected. Expert finder bot requires AllSites.Read permission.
 -   Click Add permissions.
 
 ### Step 2: Deploy to your Azure subscription
@@ -112,7 +112,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 	d. For Client secret, enter the secret that you created to grant the bot access to the Azure AD app.
 
-	e. For Tenant ID, enter the directory (tenant) ID that your recorded earlier for your AAD app.
+	e. For Tenant ID, enter the directory (tenant) ID that your recorded earlier for your Azure Active Directory app.
 	This will be the tenant associated with the users who can be authenticated.
 
 	f. For Grant type , enter "authorization_code".
@@ -150,6 +150,6 @@ Create Teams app package: to install in personal chat.
 -   Make sure that the 3 files are the  _top level_  of the ZIP package, with no nested folders.
  
 ### Step 5: Run the apps in Microsoft Teams
-1.  If your tenant has sideloading apps enabled, you can install your app by following the instructions  [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
+1.  If your tenant has side-loading apps enabled, you can install your app by following the instructions  [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 2.  You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See  [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
 3.  Install the expert finder bot (the ExpertFinder.zip package) to your personal chat.
