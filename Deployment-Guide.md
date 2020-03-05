@@ -138,9 +138,9 @@ Create Teams app package: to install in personal chat.
 -   developer.privacyUrl
 -   developer.termsOfUseUrl
 
-4.  Change the <botId> placeholder with your Azure Active Directory application's ID. This is the same GUID that you entered in the template under "Bot Client ID".
+4.  Change the `<<botId>>` placeholder with your Azure Active Directory application's ID. This is the same GUID that you entered in the template under "Bot Client ID".
     
-5.  In the "validDomains" section, replace the <> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "Expert Finder bot" as the base name, change the placeholder to ExpertFinder.azurewebsites.net.
+5.  In the "validDomains" section, replace the `<<validdomains>>` with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "Expert Finder bot" as the base name, change the placeholder to ExpertFinder.azurewebsites.net.
 Make sure to check "token.botframework.com" is added under valid domains to allow Azure AD authentication using bot OAuth service.
 
 [[/Images/manifest.PNG|App Manifest]]
