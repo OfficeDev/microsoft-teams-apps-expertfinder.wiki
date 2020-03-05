@@ -82,7 +82,7 @@ We recommend that you copy these values into a text file, using an application l
 
 10. **Site URL** : SharePoint site URL.
 
-11. **Security Key** : SharePoint security key for creating custom JWT access token.
+11. **Token Encryption Key** : Encryption key to generate custom JWT for user authentication in HTML based task module.
     
 Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
@@ -137,10 +137,10 @@ Create Teams app package: to install in personal chat.
 -   developer.privacyUrl
 -   developer.termsOfUseUrl
 
-4.  Change the <> placeholder to your Azure Active Directory application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
+4.  Change the <<botId>> placeholder with your Azure Active Directory application's ID. This is the same GUID that you entered in the template under "Bot Client ID".
     
 5.  In the "validDomains" section, replace the <> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "Expert Finder bot" as the base name, change the placeholder to ExpertFinder.azurewebsites.net.
-	Also add "token.botframework.com" in the valid domains for allowing the Azure AD sign-in prompt to open.
+Make sure to check "token.botframework.com" is added under valid domains to allow Azure AD authentication using bot OAuth service.
 
 [[/Images/manifest.PNG|App Manifest]]
 
