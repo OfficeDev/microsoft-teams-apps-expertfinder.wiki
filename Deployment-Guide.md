@@ -78,11 +78,11 @@ We recommend that you copy these values into a text file, using an application l
     
 8.  **Bot Client Secret**: The client secret of the Microsoft Teams Bot app.
     
-9.  **Tenant Id**: The tenant ID of Bot.
+9.  **Tenant Id**: The tenant ID where the bot will be installed. 
 
 10. **Site URL** : SharePoint site URL.
 
-11. **Token Encryption Key** : Encryption key to generate custom JWT for user authentication in HTML based task module.
+11. **Token Encryption Key** : By default, app will generate a unique id. This is used to generate custom JWT for user authentication in HTML based task module.
     
 Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
