@@ -132,6 +132,7 @@ Create Teams app package: to install in personal chat.
 1.  Open the Manifest\manifest.json file in a text editor.
 2.  Change the placeholder fields in the manifest to values appropriate for your organization.
 
+-   packageName : use "com.microsoft.teams.expertfinder"
 -   developer.name ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
 -   developer.websiteUrl
 -   developer.privacyUrl
