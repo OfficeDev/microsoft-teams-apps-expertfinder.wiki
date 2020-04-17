@@ -80,11 +80,9 @@ We recommend that you copy these values into a text file, using an application l
     
 9.  **Tenant Id**: The tenant ID where the bot will be installed. 
 
-10. **Site URL** : SharePoint site URL.
+10. **Site URL** : SharePoint site URL. For e.g. https://`<<TenantName>>`.sharepoint.com/
 
 11. **Token Encryption Key** : By default, app will generate a unique id. This is used to generate custom JWT for user authentication in HTML based task module.
-    
-Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
 12.  If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 13.  Agree to the Azure terms and conditions by clicking on the check box "I agree to the terms and conditions stated above" located at the bottom of the page.
