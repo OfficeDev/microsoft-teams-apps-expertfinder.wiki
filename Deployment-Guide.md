@@ -46,7 +46,7 @@ We recommend that you copy these values into a text file, using an application l
 7. In the navigation pane, click API permissions to open the API permissions panel. It is a best practice to explicitly set the API permissions for the app.
 
 -   Click Add a permission to show the Request API permissions pane.
--   Select Microsoft APIs and Microsoft Graph : Choose Delegated permissions and make sure the permissions you need are selected. Expert finder requires User.Read permission.
+-   Select Microsoft APIs and Microsoft Graph : Choose Delegated permissions and make sure the permissions you need are selected. Expert finder requires User.ReadWrite permission.
 -	Select SharePoint APIs : Choose Delegated permissions and make sure the permissions you need are selected. Expert finder bot requires AllSites.Read permission.
 -   Click Add permissions.
 
@@ -120,7 +120,7 @@ We recommend that you copy these values into a text file, using an application l
 	h. For Resource URL , enter "https://graph.microsoft.com/".
 
 	i. For Scopes, enter the names of the permissions you choose from application registration. Enter space separated values:
-	User.Read AllSites.Read
+	User.ReadWrite AllSites.Read
 
 5. Click Save.
 
