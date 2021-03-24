@@ -85,7 +85,7 @@ We recommend that you copy these values into a text file, using an application l
     
 9.  **Tenant Id**: The tenant ID where the bot will be installed.
 
-10. **Site Url** : SharePoint site URL. For e.g. https://<<TenantName>>.sharepoint.com/.
+10. **Site Url** : SharePoint site URL. https://{TenantName}.sharepoint.com/ For e.g. https://m365782354.sharepoint.com/
 
 11. **Token Encryption Key** : By default, app will generate a unique id. This is used to generate custom JWT for user authentication in HTML based task module.
     
